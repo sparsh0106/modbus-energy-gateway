@@ -32,3 +32,18 @@ jupyter notebook visualization.ipynb
 ```
 
 The meter model, register addresses, serial settings, and word order are hardware-specific. Verify them against your meter configuration before using the readings for operational decisions.
+
+---
+
+## Module Documentation
+
+- [`modbus/README.md`](modbus/README.md) — Core Modbus RTU client, WL4000 register map, and IEEE 754 float decoder
+- [`tests/README.md`](tests/README.md) — Hardware diagnostic scripts for slave discovery, word order, and polling rate
+- [`config/README.md`](config/README.md) — Serial bus JSON configuration reference
+- [`data/README.md`](data/README.md) — Logged telemetry CSV and interactive Plotly HTML exports
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
